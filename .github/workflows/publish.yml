@@ -1,0 +1,27 @@
+name: Publish update
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble installer, verify, publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          VER=$(awk '/^version:/{print $2}' latest.yml)
+          EXE=$(awk '/^path:/{print $2}' latest.yml)
+          WANT=$(awk '/^sha512:/{print $2}' latest.yml)
+          cat parts/"$EXE".part* > "$EXE"
+          GOT=$(openssl dgst -sha512 -binary "$EXE" | base64 -w0)
+          if [ "$GOT" != "$WANT" ]; then echo "Checksum mismatch, not publishing"; exit 1; fi
+          if gh release view "v$VER" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "v$VER" "$EXE" "$EXE.blockmap" latest.yml --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "v$VER" "$EXE" "$EXE.blockmap" latest.yml --repo "$GITHUB_REPOSITORY" --title "v$VER" --notes-file NOTES.md
+          fi
