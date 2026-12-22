@@ -1,1 +1,1 @@
-Drag a screen onto another to put its dots on that screen, like NXT. Drag from anywhere on the row; between rows still changes print order. Undo takes it back.
+Better inks: each swap is tested on your job as it is (tuned screens, order, merges), so the miss shown is what you get; only swaps that clearly help show; dismiss button; list stays up while it rechecks; no swap-back suggestions; warns if a swap made it worse.
