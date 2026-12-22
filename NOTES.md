@@ -1,1 +1,1 @@
-Roomier layout: base and ink settings fold into short sections, wider side panel, base-under as a two-column list, Find the best base results you can tap.
+Left panel roomier: Art settings fold into Color, Prep for print and Knock out with plain explanations; Black ink buttons 2 by 2; wider job panel.
