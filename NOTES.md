@@ -1,1 +1,1 @@
-Left panel roomier: Art settings fold into Color, Prep for print and Knock out with plain explanations; Black ink buttons 2 by 2; wider job panel.
+Upscale: art under 200 ppi gets an Upscale to 300 ppi button (AI, runs on this PC, Graphic or Photo). Settings and edits stay; your file is not changed.
