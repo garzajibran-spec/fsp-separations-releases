@@ -1,1 +1,1 @@
-Click a screen to select it without opening its settings (arrow opens them); film button on each screen; up/down arrows step through films. Auto match drops inks that aren't worth a screen; Better inks suggests dropping them.
+Film button on each screen turns film view on and off (lit green while on). Inks must matter more to keep a screen (0.3 miss or 10%).
