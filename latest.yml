@@ -1,8 +1,8 @@
-version: 1.9.2
+version: 1.9.3
 files:
-  - url: FSP-Separations-Setup-1.9.2.exe
-    sha512: bQ48UuIwwxZOccaaVQi+a/pG82p2KM6a6wBbPZI8N3wIlIGgI5xNuTuCKqgyhhZ/oAGl5prRSrmvCUgB7x0yVw==
-    size: 160934174
-path: FSP-Separations-Setup-1.9.2.exe
-sha512: bQ48UuIwwxZOccaaVQi+a/pG82p2KM6a6wBbPZI8N3wIlIGgI5xNuTuCKqgyhhZ/oAGl5prRSrmvCUgB7x0yVw==
-releaseDate: '2026-12-22T19:38:04.140Z'
+  - url: FSP-Separations-Setup-1.9.3.exe
+    sha512: msSA/Wi47iRYU9UFgbUBcKUENLfi41mDTQ2gFRZNKwn+hCS8jLIySr8tX6Py6zMSA5g5JL65nS+m9xU/9br9RA==
+    size: 160935251
+path: FSP-Separations-Setup-1.9.3.exe
+sha512: msSA/Wi47iRYU9UFgbUBcKUENLfi41mDTQ2gFRZNKwn+hCS8jLIySr8tX6Py6zMSA5g5JL65nS+m9xU/9br9RA==
+releaseDate: '2026-12-22T20:06:20.989Z'

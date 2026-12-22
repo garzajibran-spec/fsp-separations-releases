@@ -1,1 +1,1 @@
-Better inks: each swap is tested on your job as it is (tuned screens, order, merges), so the miss shown is what you get; only swaps that clearly help show; dismiss button; list stays up while it rechecks; no swap-back suggestions; warns if a swap made it worse.
+Click a screen to select it without opening its settings (arrow opens them); film button on each screen; up/down arrows step through films. Auto match drops inks that aren't worth a screen; Better inks suggests dropping them.
