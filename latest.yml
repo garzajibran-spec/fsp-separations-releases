@@ -1,8 +1,8 @@
-version: 1.8.1
+version: 1.8.2
 files:
-  - url: FSP-Separations-Setup-1.8.1.exe
-    sha512: d2HRr8SnQ+9xn9zdJhfhqKDNbvne+FobQt1hjSwEpfL6jJ9Xz1UmMJ0Bbtw/9cwRM/UTXQ2SlRc8tDsKfspKwg==
-    size: 121487553
-path: FSP-Separations-Setup-1.8.1.exe
-sha512: d2HRr8SnQ+9xn9zdJhfhqKDNbvne+FobQt1hjSwEpfL6jJ9Xz1UmMJ0Bbtw/9cwRM/UTXQ2SlRc8tDsKfspKwg==
-releaseDate: '2026-12-22T16:38:54.640Z'
+  - url: FSP-Separations-Setup-1.8.2.exe
+    sha512: E62l6l3D3dWhG6rdJGPqMssaUbqHn0njtmcvtZyMMAzFoZXS9nYXk4wHYuKp+t8AbOP3tj9RXNcWEig6NSzonA==
+    size: 121488543
+path: FSP-Separations-Setup-1.8.2.exe
+sha512: E62l6l3D3dWhG6rdJGPqMssaUbqHn0njtmcvtZyMMAzFoZXS9nYXk4wHYuKp+t8AbOP3tj9RXNcWEig6NSzonA==
+releaseDate: '2026-12-22T16:52:44.489Z'
