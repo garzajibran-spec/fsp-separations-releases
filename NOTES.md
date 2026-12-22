@@ -1,1 +1,1 @@
-Dots that won't hold are dropped or bumped per mesh. Press: lines per inch, smallest dot, dot gain. Base ink color (white, grays, blue gray). Base follows the art's lightness. Preview uses the same dot gain as the seps.
+Prep for print: set black and white points, sharpen lightness only.
