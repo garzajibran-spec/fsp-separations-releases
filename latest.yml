@@ -1,8 +1,8 @@
-version: 1.6.0
+version: 1.7.0
 files:
-  - url: FSP-Separations-Setup-1.6.0.exe
-    sha512: LqsYEcZW0Q++6d/ZilV8B8WJ+vgQoHBzrREd7qRvmtaUoBJMxm1MWs8h3e5hdrHdpguN56m80n8XvWfmO9KeOg==
-    size: 121484955
-path: FSP-Separations-Setup-1.6.0.exe
-sha512: LqsYEcZW0Q++6d/ZilV8B8WJ+vgQoHBzrREd7qRvmtaUoBJMxm1MWs8h3e5hdrHdpguN56m80n8XvWfmO9KeOg==
-releaseDate: '2026-12-22T05:14:39.784Z'
+  - url: FSP-Separations-Setup-1.7.0.exe
+    sha512: w9jcgMDoAoxjbSiJaftFP5F+rPpAuMoA2709BoIMYX83VuySzL9yxK4vGySUR++vE9q8drFU3DA/CxN8Yy07jw==
+    size: 121485826
+path: FSP-Separations-Setup-1.7.0.exe
+sha512: w9jcgMDoAoxjbSiJaftFP5F+rPpAuMoA2709BoIMYX83VuySzL9yxK4vGySUR++vE9q8drFU3DA/CxN8Yy07jw==
+releaseDate: '2026-12-22T15:54:43.202Z'
