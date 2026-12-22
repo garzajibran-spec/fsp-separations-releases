@@ -1,1 +1,1 @@
-Super Royal added to the stock inks.
+Mesh per screen. Bigger Auto tune (also tries fill, faint dots, base). Fluorescents in Ideas. Auto match keeps a twin ink only when it helps. Flash warning on Save film. Ink test strip film. Highlight white choke.
