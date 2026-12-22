@@ -1,1 +1,1 @@
-Mesh per screen. Bigger Auto tune (also tries fill, faint dots, base). Fluorescents in Ideas. Auto match keeps a twin ink only when it helps. Flash warning on Save film. Ink test strip film. Highlight white choke.
+Grayscale and Duotone modes. Knock out a white or black background. Custom base: take the base out from under any ink.
