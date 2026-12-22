@@ -1,1 +1,1 @@
-Film button on each screen turns film view on and off (lit green while on). Inks must matter more to keep a screen (0.3 miss or 10%).
+Separations are more accurate on every test design: smoothing no longer pulls a color away from the art (it was turning dark greens gray). Added a green ink now gets used properly.
