@@ -1,1 +1,1 @@
-Smoother separations: neighboring colors keep the same ink recipe, so smoke, glows and fades no longer break into blotches. Softer white and solid snap rules.
+Dots that won't hold are dropped or bumped per mesh. Press: lines per inch, smallest dot, dot gain. Base ink color (white, grays, blue gray). Base follows the art's lightness. Preview uses the same dot gain as the seps.
