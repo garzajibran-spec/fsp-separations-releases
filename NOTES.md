@@ -1,1 +1,1 @@
-Less yellow under reds: yellow only goes where the red dots cover it, so reds stop printing orange. The Real dots view now includes dot gain.
+Gray ink does the grays with far less base. White no longer peeks between dots in dark colors. Cleaner grays and whites, smoother dark fades, yellow rule on true reds only.
