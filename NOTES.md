@@ -1,1 +1,1 @@
-PMS 186 is a stock ink now: Auto match can pick it by itself (deeper true red next to Red 032).
+Less yellow under reds: yellow only goes where the red dots cover it, so reds stop printing orange. The Real dots view now includes dot gain.
