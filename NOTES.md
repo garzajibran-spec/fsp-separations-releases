@@ -1,1 +1,1 @@
-Truer reds: colors hold their hue instead of leaning (reds no longer go orange to gain depth). Auto match, Auto tune and Better inks count hue lean, and Color miss says so when a color leans.
+PMS 186 is a stock ink now: Auto match can pick it by itself (deeper true red next to Red 032).
