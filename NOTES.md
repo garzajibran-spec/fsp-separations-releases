@@ -1,1 +1,1 @@
-White base on black shirts now holds its tones: it follows the art from dark to light and tops out near 90% instead of printing solid. Less base ink.
+Final white pops harder in true highlights while the base keeps the detail. Colored shirts: fixes a base that got too heavy in 1.9.18.
