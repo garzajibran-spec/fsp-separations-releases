@@ -1,1 +1,1 @@
-More detail in the white base: soft fades end smoothly instead of in hard-edged islands, and bleed no longer eats thin details and smoke.
+Detail first: Auto match, Auto tune and Better inks now go by how much of the art's detail the print keeps, before color. New Detail kept score. Strong colors keep their shading.
