@@ -1,1 +1,1 @@
-Final white pops harder in true highlights while the base keeps the detail. Colored shirts: fixes a base that got too heavy in 1.9.18.
+More detail in the white base: soft fades end smoothly instead of in hard-edged islands, and bleed no longer eats thin details and smoke.
