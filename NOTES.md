@@ -1,1 +1,1 @@
-Detail first: Auto match, Auto tune and Better inks now go by how much of the art's detail the print keeps, before color. New Detail kept score. Strong colors keep their shading.
+White base on black shirts now matches the shop's proven film levels. True orange, brown, purple and pink get their own screens when the art has them. Bleed retuned for the new base.
