@@ -1,1 +1,1 @@
-New Base starts at control on black shirts, in steps of 1 and 5.
+Smoother color films, more detail and much faster. Fades and edges on the color screens come out clean. Auto match, Auto tune and Save film take a fraction of the time. The base is unchanged on black shirts, and other shirt colors separate the same as before.
