@@ -1,1 +1,1 @@
-New Flat solids switch: big solid colors print as one clean ink, with a checkbox per color. Colors with no close ink stay mixed. Better ink picks on white and light shirts.
+Auto tune no longer adds ink that only looks better in one score. Better inks is stricter and can now suggest PMS 072, PMS 2736 and Reflex Blue for electric blues.
