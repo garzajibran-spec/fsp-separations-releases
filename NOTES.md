@@ -1,1 +1,1 @@
-One standard red. Auto match and Better inks only use Red 032, and Better inks no longer offers an ink that makes the color worse. Any other red can still be picked by hand.
+Less white base showing in dark blues. Auto match and Better inks now follow the same rules, so one no longer argues with the other. Orange, brown and pink are only suggested where the art has them.
