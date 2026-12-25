@@ -1,1 +1,1 @@
-Smoother color films, more detail and much faster. Fades and edges on the color screens come out clean. Auto match, Auto tune and Save film take a fraction of the time. The base is unchanged on black shirts, and other shirt colors separate the same as before.
+Auto match only picks Orange, Brown or Pink when that color is really in the art. It also sees soft cream and tan now, so designs with those get a yellow or gold.
