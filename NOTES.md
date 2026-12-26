@@ -1,1 +1,1 @@
-One setup for black and colored shirts: under Black ink pick Black + colored. The normal screens stay the same and a Black screen is added for colored garments only.
+Vector art rebuilt: opens much faster, picks standard inks within 8 screens, leaves out the box behind the art, solid base with even small type, no base under black on colored shirts, and Black + colored works. Gradients, photos and live text can be separated as a picture.
