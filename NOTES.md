@@ -1,1 +1,1 @@
-Vector art rebuilt: opens much faster, picks standard inks within 8 screens, leaves out the box behind the art, solid base with even small type, no base under black on colored shirts, and Black + colored works. Gradients, photos and live text can be separated as a picture.
+Black never gets white base under it. On bright shirts gray ink blocks the shirt in the dark grays instead. Solid art is labeled 110 base and 156 colors, and 156 base when it has a lot of fine detail.
