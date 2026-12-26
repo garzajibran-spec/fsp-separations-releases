@@ -1,1 +1,1 @@
-Black never gets white base under it. On bright shirts gray ink blocks the shirt in the dark grays instead. Solid art is labeled 110 base and 156 colors, and 156 base when it has a lot of fine detail.
+Vector files with fades, photos, shadows and in-between shades now separate in one job: solids stay solid, only the fades get halftones, and every edge stays vector sharp. Live PDF text turns into outlines. Cleaner base and bleed around small type.
