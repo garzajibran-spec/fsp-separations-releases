@@ -1,1 +1,1 @@
-New in Save film: Sharp dots (the app makes solid black dots that follow the art) and Detail push. Both are off until you pick them.
+Sharp dots: the base now hides under the colors, so no white specks show inside blues and reds.
