@@ -1,1 +1,1 @@
-Vector files with fades, photos, shadows and in-between shades now separate in one job: solids stay solid, only the fades get halftones, and every edge stays vector sharp. Live PDF text turns into outlines. Cleaner base and bleed around small type. This build also clears stray specks at sharp corners.
+Save film can now save the sep to the Seps page in OnePass: customer, inks, mesh, size and a small picture. Sign in once with your OnePass email.
