@@ -1,1 +1,1 @@
-Every screen now has a Tone curve, the white base and final white too: five ranges from faint dots to near solid, a curve to drag, and quick shapes for more or less contrast and ink. Films stay the same until you change a curve.
+The app is now called Underbase everywhere in Windows: the program, its folders and its installer. Your settings, sign-in and films waiting for OnePass move with it. If you pinned it to the taskbar, you may need to pin it again.
