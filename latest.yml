@@ -1,8 +1,8 @@
-version: 1.13.1
+version: 1.14.0
 files:
-  - url: Underbase-Setup-1.13.1.exe
-    sha512: JD3MGWLAVxMZgPZsTrAjkckeFkK8t1wv6hEujgSCaQ7tr5So+1grJn0JMqeSj7bGH8QC5FPSntDi+vos4AX3ng==
-    size: 161211644
-path: Underbase-Setup-1.13.1.exe
-sha512: JD3MGWLAVxMZgPZsTrAjkckeFkK8t1wv6hEujgSCaQ7tr5So+1grJn0JMqeSj7bGH8QC5FPSntDi+vos4AX3ng==
-releaseDate: '2027-01-01T23:27:52.811Z'
+  - url: Underbase-Setup-1.14.0.exe
+    sha512: 1fDpV5XTk7ZCKjVeNg1JgirUraIBH77toXNDcfDjR+b654QizqPPv0eBCTfjjye2M0lKftPvMFQ1Au/1/r1hag==
+    size: 161233571
+path: Underbase-Setup-1.14.0.exe
+sha512: 1fDpV5XTk7ZCKjVeNg1JgirUraIBH77toXNDcfDjR+b654QizqPPv0eBCTfjjye2M0lKftPvMFQ1Au/1/r1hag==
+releaseDate: '2027-01-01T23:29:53.595Z'

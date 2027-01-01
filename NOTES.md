@@ -1,1 +1,1 @@
-Solid base under bright strong colors, less final white on them. Print order tune, Reset sliders, Check color moves, on press preview from shirt photos with 1 or 2 rounds. Auto crop, press size lock, size buttons, ready check, background remover for plain colors, press sheet button with a shirt mockup.
+Solid base under bright strong colors, less final white on them. Print order tune, Reset sliders, Check color moves, press preview with 1 or 2 rounds. Auto crop, press size lock, size buttons, ready check, plain background remover, press sheet button with a shirt mockup.
