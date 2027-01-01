@@ -1,1 +1,1 @@
-FSP Separations is now called Underbase, with a new logo, icon and colors. Your settings, sign-ins and seps stay as they are.
+Every screen now has a Tone curve, the white base and final white too: five ranges from faint dots to near solid, a curve to drag, and quick shapes for more or less contrast and ink. Films stay the same until you change a curve.
