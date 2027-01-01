@@ -1,1 +1,1 @@
-Save film can now save the sep to the Seps page in OnePass: customer, inks, mesh, size and a small picture. Sign in once with your OnePass email.
+Work from a OnePass order: Make seps on an order opens it here with its art. Save film asks which order it is for; the film and its art go on that order by themselves.
