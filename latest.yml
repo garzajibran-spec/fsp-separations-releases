@@ -1,8 +1,8 @@
-version: 1.14.3
+version: 1.14.4
 files:
-  - url: Underbase-Setup-1.14.3.exe
-    sha512: ZyS+vtTJ6X6lnGOwodCUeo8fwGtJd76iMLwU8lVPcOUmqWnWPaqIITY7fNVO6cIVsH7yf5lYpwKOGMncXVNACA==
-    size: 161252090
-path: Underbase-Setup-1.14.3.exe
-sha512: ZyS+vtTJ6X6lnGOwodCUeo8fwGtJd76iMLwU8lVPcOUmqWnWPaqIITY7fNVO6cIVsH7yf5lYpwKOGMncXVNACA==
-releaseDate: '2027-01-02T06:09:46.323Z'
+  - url: Underbase-Setup-1.14.4.exe
+    sha512: RynD+onRMsLpNivJ5nUAh3zXr4J1qgHNRdfPsEdb29bwLFiiFNhVL6E+xnXrzeVOcvLAlA54L8nSpSlyyNNo5A==
+    size: 161252169
+path: Underbase-Setup-1.14.4.exe
+sha512: RynD+onRMsLpNivJ5nUAh3zXr4J1qgHNRdfPsEdb29bwLFiiFNhVL6E+xnXrzeVOcvLAlA54L8nSpSlyyNNo5A==
+releaseDate: '2027-01-02T08:05:59.702Z'
