@@ -1,1 +1,1 @@
-One round of color, tested on the Spike GTA films. Films are real solid black dots now, not grayscale. Darker darks, stronger reds and blues, smooth fades and clouds, truck highlights, and a Shadows control. Yellow prints on its own angle so orange skies stay orange.
+Pick the order and the film names itself: company, what the order is called, then where it prints. Names you type are never changed.
