@@ -1,1 +1,1 @@
-Grays print in real gray ink with more detail, skin tones look like skin, and dark greens are greener. Cleaner black letters on gray, and smoother sunset skies. Tested on Pasadena and the Spike GTA films.
+Grays print in real gray ink with more detail, skin tones look like skin, and dark greens are greener. Cleaner black letters on gray, and smoother sunset skies. Includes the company-first film names from 1.14.2.
