@@ -1,1 +1,1 @@
-Pick the order and the film names itself: company, what the order is called, then where it prints. Names you type are never changed.
+Grays print in real gray ink with more detail, skin tones look like skin, and dark greens are greener. Cleaner black letters on gray, and smoother sunset skies. Tested on Pasadena and the Spike GTA films.
