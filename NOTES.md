@@ -1,1 +1,1 @@
-Solid base under bright strong colors, less final white on them. Print order tune, Reset sliders, Check color moves, press preview with 1 or 2 rounds. Auto crop, press size lock, size buttons, ready check, plain background remover, press sheet button with a shirt mockup.
+One round of color, tested on the Spike GTA films. Films are real solid black dots now, not grayscale. Darker darks, stronger reds and blues, smooth fades and clouds, truck highlights, and a Shadows control. Yellow prints on its own angle so orange skies stay orange.
